@@ -1,0 +1,22 @@
+﻿# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files with secrets
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright browsers (large)
+**/playwright-browsers/
+
+# Node modules (if any)
+node_modules/
