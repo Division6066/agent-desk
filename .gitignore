@@ -20,3 +20,8 @@ Thumbs.db
 
 # Node modules (if any)
 node_modules/
+
+# Third-party agent tools installed by .cursor/install.sh
+/UFO/
+/web-ui/
+/open-interpreter/

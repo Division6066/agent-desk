@@ -17,6 +17,29 @@ C:\agents\launch.ps1
 
 ---
 
+##  ON LINUX / macOS (or a Cloud Agent)?
+
+The tools install into per-tool virtual environments via [`uv`](https://docs.astral.sh/uv/).
+Cloud Agents run `.cursor/install.sh` automatically; to set up manually run:
+
+```bash
+bash .cursor/install.sh
+```
+
+Then use the shell launchers (mirrors of the `.bat` files):
+
+| File | What it does |
+|------|--------------|
+| `./launch.sh` | Interactive menu |
+| `./launch-webui.sh` | Browser automation (http://127.0.0.1:7788) |
+| `./launch-interpreter.sh` | Chat-based coding assistant |
+| `./launch-ufo.sh` | Microsoft UFO — Windows-only automation |
+
+> UFO drives the Windows desktop, so its automation only works on Windows.
+> On Linux the code and CLI install and run, but it cannot control apps.
+
+---
+
 ##  FIRST TIME? Add your API keys!
 
 ### 1 UFO (Windows automation)
